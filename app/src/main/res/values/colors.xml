@@ -1,0 +1,9 @@
+<resources>
+    <color name="screen_background">#080808</color>
+    <color name="surface">#292929</color>
+    <color name="text_primary">#F3F3F3</color>
+    <color name="text_secondary">#B9B9B9</color>
+    <color name="text_hint">#858585</color>
+    <color name="accent">#A9BFFF</color>
+    <color name="send_icon">#101010</color>
+</resources>
